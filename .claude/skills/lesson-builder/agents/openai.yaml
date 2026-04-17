@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lesson Builder"
+  short_description: "Build a Notus lesson page from normalized source material"
+  default_prompt: "Use $lesson-builder to create the lesson page for unit <slug>."

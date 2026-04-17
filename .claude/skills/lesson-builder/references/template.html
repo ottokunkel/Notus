@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TITLE}} | Notus</title>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)'], ['$', '$']],
+      displayMath: [['\\[', '\\]'], ['$$', '$$']],
+      processEscapes: true
+    },
+    svg: { fontCache: 'global' },
+    options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+  };
+  window.NOTUS_TUTOR = { title: "Study Assistant" };
+</script>
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  :root{
+    --ink:#1b1b19; --muted:#605d57; --accent:#215d52; --accent2:#8c4f2d;
+    --rule:#ddd6cb; --bg:#f4efe6; --card:#fffdf8; --soft:#f7f3eb;
+  }
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+  .wrap{max-width:840px;margin:0 auto;padding:36px 24px 72px}
+  .crumbs{font:500 12px/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--muted);margin-bottom:10px}
+  h1{margin:0 0 6px;font-size:2.4rem;color:var(--accent)}
+  .sub{color:var(--muted);margin-bottom:22px}
+  h2{margin:28px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--accent);color:var(--accent)}
+  .callout,.practice,.key{background:rgba(255,253,248,.92);border:1px solid var(--rule);border-radius:14px}
+  .callout,.key{padding:12px 14px;margin:12px 0}
+  .practice{padding:14px 16px;margin:16px 0}
+  .qnum{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:3px 8px;margin-right:8px;font:600 11px/1 -apple-system,"Helvetica Neue",Arial,sans-serif}
+  .soln{margin-top:8px;padding:10px 12px;border-radius:10px;background:var(--soft);border:1px solid var(--rule)}
+  pre,code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  mjx-container{font-size:100% !important}
+</style>
+<link rel="stylesheet" href="../../static/chat-sidebar.css">
+</head>
+<body data-tutor-title="Study Assistant">
+<main class="wrap">
+  <div class="crumbs"><a href="../../index.html">&larr; index</a> &middot; <a href="./index.html">unit overview</a></div>
+  <h1>{{TITLE}}</h1>
+  <div class="sub">{{SUBTITLE}}</div>
+
+  <h2>1. The big picture</h2>
+  <p>{{TODO}}</p>
+
+  <div class="callout"><strong>Why this matters.</strong> {{TODO}}</div>
+
+  <h2>2. Core ideas</h2>
+  <p>{{TODO}}</p>
+
+  <div class="practice">
+    <h3><span class="qnum">Q1</span>{{QUESTION}}</h3>
+    <p>{{PROMPT}}</p>
+    <details>
+      <summary>Show solution</summary>
+      <div class="soln">{{SOLUTION}}</div>
+    </details>
+  </div>
+
+  <h2>3. Worked example</h2>
+  <p>{{TODO}}</p>
+
+  <h2>4. Variations</h2>
+  <p>{{TODO}}</p>
+
+  <h2>5. Pitfalls or advanced angle</h2>
+  <p>{{TODO}}</p>
+
+  <h2>6. Key takeaways</h2>
+  <ul>
+    <li>{{TODO}}</li>
+    <li>{{TODO}}</li>
+    <li>{{TODO}}</li>
+  </ul>
+
+  <h2>7. Wrap-up question</h2>
+  <div class="practice">
+    <h3><span class="qnum">Q-final</span>{{QUESTION}}</h3>
+    <p>{{PROMPT}}</p>
+    <details>
+      <summary>Show solution</summary>
+      <div class="soln">{{SOLUTION}}</div>
+    </details>
+  </div>
+</main>
+<script src="../../static/chat-sidebar.js" defer></script>
+</body>
+</html>

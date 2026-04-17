@@ -1,0 +1,4 @@
+interface:
+  display_name: "Practice Builder"
+  short_description: "Build a Notus practice page from normalized source material"
+  default_prompt: "Use $practice-builder to create the practice page for unit <slug>."
